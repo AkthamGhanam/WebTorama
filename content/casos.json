@@ -459,20 +459,21 @@
       "id": "diseno-social-media",
       "slug": "diseno-social-media",
       "titulo": "Diseño para social media",
-      "cliente": "ProLíder, Diseños JD y Alpha Travel",
+      "autor": "Torama Agency",
+      "fecha": "2026-10-24",
+      "cuerpo": "Diseño siguiendo los objetivos de comunicación de cada empresa.",
+      "portada": "content/media/casos/social-media-1.webp",
+      "destacado": false,
+      "publicado": true,
+      "cliente": "Inmobiliaria ProLíder",
       "categoria": "diseno",
       "resumen": "Diseño siguiendo los objetivos de comunicación de cada empresa.",
-      "cuerpo": "Diseño siguiendo los objetivos de comunicación de las empresas ProLíder (inmobiliaria), Diseños JD (marca de ropa deportiva) y Alpha Travel (agencia de viajes).",
-      "portada": "content/media/casos/social-media-1.webp",
+      "video": "",
+      "videos": [],
       "galeria": [
         "content/media/casos/social-media-2.webp"
       ],
-      "video": "",
-      "metricas": [],
-      "autor": "Torama Agency",
-      "fecha": "2026-10-24",
-      "destacado": false,
-      "publicado": true
+      "metricas": []
     }
   ]
 }
