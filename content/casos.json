@@ -4,12 +4,15 @@
       "id": "psicomooc-reels",
       "slug": "psicomooc-reels",
       "titulo": "Reels que llenan formaciones",
-      "cliente": "Psicomooc",
-      "categoria": "audiovisual",
-      "resumen": "Reels para promocionar el Bootcamp para psicólogos, el Congreso de Psicología Pop y las formaciones de Psicomooc.",
+      "autor": "Torama Agency",
+      "fecha": "2026-11-13",
       "cuerpo": "Producción de reels para Psicomooc: guion, rodaje y edición con subtítulos dinámicos, pensados para promocionar sus formaciones online y presenciales en distintas ciudades de Venezuela.\n\nEn esta serie están el **Bootcamp para psicólogos**, el **Congreso de Psicología Pop**, una pieza divulgativa sobre **Skinner** y el video del **Congreso de Terapias de Tercera Generación**, realizado con inteligencia artificial.",
       "portada": "content/media/casos/video/psicomooc-bootcamp.webp",
-      "galeria": [],
+      "destacado": true,
+      "publicado": true,
+      "cliente": "Psicomooc",
+      "categoria": "contenido",
+      "resumen": "Reels para promocionar el Bootcamp para psicólogos, el Congreso de Psicología Pop y las formaciones de Psicomooc.",
       "video": "",
       "videos": [
         {
@@ -41,11 +44,8 @@
           "dur": 73
         }
       ],
-      "metricas": [],
-      "autor": "Torama Agency",
-      "fecha": "2026-11-13",
-      "destacado": true,
-      "publicado": true
+      "galeria": [],
+      "metricas": []
     },
     {
       "id": "hotel-manantial-eventos",
