@@ -313,26 +313,6 @@
       "publicado": true
     },
     {
-      "id": "omega-travel",
-      "slug": "omega-travel",
-      "titulo": "Contenido que conecta con viajeros",
-      "cliente": "Omega Travel",
-      "categoria": "contenido",
-      "resumen": "Piezas de contenido para redes sociales alineadas a la marca.",
-      "cuerpo": "Creación de contenido para redes sociales de Omega Travel, alineado a la marca y a sus objetivos de comunicación.",
-      "portada": "content/media/casos/omega-travel-1.webp",
-      "galeria": [
-        "content/media/casos/omega-travel-2.webp",
-        "content/media/casos/omega-travel-3.webp"
-      ],
-      "video": "",
-      "metricas": [],
-      "autor": "Torama Agency",
-      "fecha": "2026-11-04",
-      "destacado": false,
-      "publicado": true
-    },
-    {
       "id": "hotel-manantial",
       "slug": "hotel-manantial",
       "titulo": "Eventos contados con calidad e inmediatez",
