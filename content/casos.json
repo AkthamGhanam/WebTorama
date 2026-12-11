@@ -117,12 +117,15 @@
       "id": "lux-spa-depilacion-laser",
       "slug": "lux-spa-depilacion-laser",
       "titulo": "¿El láser duele?",
-      "cliente": "Lux Spa",
-      "categoria": "audiovisual",
-      "resumen": "Reel informativo sobre la depilación láser: qué hacer antes de la primera cita.",
+      "autor": "Torama Agency",
+      "fecha": "2026-11-10",
       "cuerpo": "Reel informativo para Lux Spa sobre la depilación láser: responde las dudas más frecuentes y explica qué hacer antes de la primera cita, con la especialista frente a cámara y subtítulos dinámicos.",
       "portada": "content/media/casos/video/lux-spa-depilacion-laser.webp",
-      "galeria": [],
+      "destacado": false,
+      "publicado": true,
+      "cliente": "Lux Spa",
+      "categoria": "contenido",
+      "resumen": "Reel informativo sobre la depilación láser: qué hacer antes de la primera cita.",
       "video": "",
       "videos": [
         {
@@ -133,11 +136,8 @@
           "dur": 74
         }
       ],
-      "metricas": [],
-      "autor": "Torama Agency",
-      "fecha": "2026-11-10",
-      "destacado": false,
-      "publicado": true
+      "galeria": [],
+      "metricas": []
     },
     {
       "id": "miss-beauty-continental",
