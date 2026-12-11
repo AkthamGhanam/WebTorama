@@ -84,12 +84,15 @@
       "id": "omega-travel-reels",
       "slug": "omega-travel-reels",
       "titulo": "Reels que venden viajes",
-      "cliente": "Omega Travel",
-      "categoria": "audiovisual",
-      "resumen": "Reels con historias reales de asesoría de viajes: Curazao y conexiones de vuelo.",
+      "autor": "Torama Agency",
+      "fecha": "2026-11-11",
       "cuerpo": "Reels para Omega Travel grabados con su propio equipo: historias reales de clientes y consejos de viaje, con subtítulos y edición pensada para redes sociales.",
       "portada": "content/media/casos/video/omega-travel-curazao.webp",
-      "galeria": [],
+      "destacado": false,
+      "publicado": true,
+      "cliente": "Omega Travel",
+      "categoria": "contenido",
+      "resumen": "Reels con historias reales de asesoría de viajes: Curazao y conexiones de vuelo.",
       "video": "",
       "videos": [
         {
@@ -107,11 +110,8 @@
           "dur": 44
         }
       ],
-      "metricas": [],
-      "autor": "Torama Agency",
-      "fecha": "2026-11-11",
-      "destacado": false,
-      "publicado": true
+      "galeria": [],
+      "metricas": []
     },
     {
       "id": "lux-spa-depilacion-laser",
