@@ -291,27 +291,6 @@
       "publicado": true
     },
     {
-      "id": "hotel-manantial",
-      "slug": "hotel-manantial",
-      "titulo": "Eventos contados con calidad e inmediatez",
-      "cliente": "Hotel Manantial",
-      "categoria": "contenido",
-      "resumen": "Recapitular los eventos realizados en la empresa y proyectarlos con calidad e inmediatez.",
-      "cuerpo": "El objetivo es recapitular los eventos realizados en la empresa y proyectarlos con calidad e inmediatez.",
-      "portada": "content/media/casos/hotel-manantial-1.webp",
-      "galeria": [
-        "content/media/casos/hotel-manantial-2.webp",
-        "content/media/casos/hotel-manantial-3.webp",
-        "content/media/casos/hotel-manantial-4.webp"
-      ],
-      "video": "",
-      "metricas": [],
-      "autor": "Torama Agency",
-      "fecha": "2026-11-03",
-      "destacado": false,
-      "publicado": true
-    },
-    {
       "id": "polas",
       "slug": "polas",
       "titulo": "Polas",
