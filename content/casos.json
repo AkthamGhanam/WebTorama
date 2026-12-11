@@ -274,25 +274,20 @@
       "publicado": true
     },
     {
-      "id": "miss-diamante-venezuela",
-      "slug": "miss-diamante-venezuela",
-      "titulo": "Spot en tiempo récord",
-      "cliente": "Miss Diamante Venezuela",
+      "id": "preview-agency",
+      "slug": "preview-agency",
+      "titulo": "Reinauguración en la torre exterior",
+      "cliente": "Preview Agency",
       "categoria": "audiovisual",
-      "resumen": "Un spot producido en menos de 24 horas gracias a la coordinación entre grabación y edición.",
-      "cuerpo": "Spot realizado para la organización Miss Diamante Venezuela, producido en **menos de 24 horas** gracias a la coordinación entre los equipos de grabación y edición.\n\nMientras los camarógrafos grababan en Tucacas, el equipo de editores montaba el material en tiempo real. Ambos equipos trabajaron al mismo tiempo y el spot salió en menos de un día.",
-      "portada": "content/media/casos/miss-diamante-1.webp",
+      "resumen": "Cobertura audiovisual profesional de la reinauguración de Preview Agency.",
+      "cuerpo": "Cobertura audiovisual profesional de la reinauguración de Preview Agency en su torre exterior.\n\nEl video se grabó con cámara profesional y equipos de alta gama, con entrevistas en vivo durante el evento, y recoge el ambiente y los momentos clave de la jornada. El resultado es un spot de aspecto corporativo y cinematográfico que muestra la nueva etapa de la marca.",
+      "portada": "content/media/casos/preview-agency-1.webp",
       "galeria": [],
       "video": "",
-      "metricas": [
-        {
-          "valor": "< 24 h",
-          "etiqueta": "de producción"
-        }
-      ],
+      "metricas": [],
       "autor": "Torama Agency",
-      "fecha": "2026-11-07",
-      "destacado": true,
+      "fecha": "2026-11-06",
+      "destacado": false,
       "publicado": true
     },
     {
