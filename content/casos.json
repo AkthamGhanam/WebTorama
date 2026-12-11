@@ -374,25 +374,6 @@
       "publicado": true
     },
     {
-      "id": "psicomooc-congreso-ia",
-      "slug": "psicomooc-congreso-ia",
-      "titulo": "Congreso de Terapias de Tercera Generación",
-      "cliente": "Psicomooc",
-      "categoria": "ia",
-      "resumen": "Video promocional creado con inteligencia artificial para anunciar el congreso.",
-      "cuerpo": "Video promocional creado con inteligencia artificial para anunciar el Congreso de Terapias de Tercera Generación.\n\nA partir de fotografías del espacio del congreso, la IA animó a los referentes intelectuales de estas terapias. Así se logra un video dinámico y diferente sin una grabación tradicional, que presenta el evento y a sus figuras con un tono académico y profesional.",
-      "portada": "content/media/casos/psicomooc-congreso-1.webp",
-      "galeria": [
-        "content/media/casos/psicomooc-congreso-2.webp"
-      ],
-      "video": "",
-      "metricas": [],
-      "autor": "Torama Agency",
-      "fecha": "2026-11-02",
-      "destacado": false,
-      "publicado": true
-    },
-    {
       "id": "lux-spa-laser",
       "slug": "lux-spa-laser",
       "titulo": "Tratamiento dermatológico con láser",
